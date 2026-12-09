@@ -1,5 +1,10 @@
 # Change Log
 
+## [2.0.0-rc.2](https://github.com/cmderdev/cmder/releases/tag/v2.0.0-rc.2) (2026-12-12)
+
+### Fixes
+
+- Fix the rc.1 regression where `/nix_tools 0` (or `nix_tools=0`) still added Git's native and Unix tool directories to `PATH`. Keep Git itself available and preserve modes 1 and 2 in both initial startup and newly generated `user_init.cmd` files. Existing user-owned startup files are not overwritten. See [cmderdev/cmder#2214](https://github.com/cmderdev/cmder/issues/2214).
 
 ## [2.0.0-rc.1](https://github.com/cmderdev/cmder/releases/tag/v2.0.0-rc.1) (2026-11-10)
 
